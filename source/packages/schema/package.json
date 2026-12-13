@@ -1,0 +1,21 @@
+{
+  "name": "@b5d/schema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BIM-5D readable data contract: types, units, CSV, GLB helpers and validators",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./protocol": "./src/protocol.ts",
+    "./planning": "./src/planning.ts",
+    "./csv": "./src/csv.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "exceljs": "^4.4.0"
+  }
+}

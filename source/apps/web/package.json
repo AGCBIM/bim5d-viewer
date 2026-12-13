@@ -1,0 +1,20 @@
+{
+  "name": "@b5d/web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "BIM-5D web viewer (3D model with 4D schedule and 5D cost), published to AGCBIM/bim5d-viewer",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@xeokit/xeokit-sdk": "^2.6.114",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "vite": "5.4.11"
+  }
+}
